@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-04T23:38:44Z",
+  "updated_utc": "2026-12-04T23:43:50Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
-  "summary_age_s": 13,
+  "summary_age_s": 108,
   "mode": "LIVE",
   "trade_allowed": true,
   "orb_error": null,
@@ -362,10 +362,12 @@
     }
   },
   "watchdog_last": {
-    "utc": "2026-12-04T22:10:31Z",
-    "event": "recheck",
-    "trade_allowed": true,
-    "status_age": 12.577916145324707
+    "utc": "2026-12-04T23:43:37Z",
+    "event": "skip_stale_status",
+    "status": [
+      95.68963694572449,
+      true
+    ]
   },
   "live_entries_logged": 15
 }
