@@ -1,5 +1,5 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-07T04:10:06Z",
+  "updated_utc": "2026-12-07T12:03:44Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
@@ -10,31 +10,320 @@ window.BG_DATA = {
   "kpis": {
     "balance": 5005.98,
     "equity": 5005.98,
-    "net_pnl": 0.0,
-    "win_rate": 0.0,
-    "wins": 0,
-    "losses": 0,
-    "total_trades": 0,
-    "profit_factor": 0.0,
+    "net_pnl": 5.98,
+    "win_rate": 37.5,
+    "wins": 6,
+    "losses": 10,
+    "total_trades": 16,
+    "profit_factor": 1.04,
     "target": 5500.0,
     "to_target": 494.02,
     "daily_floor": 4805.98,
     "room_daily": 200.0,
     "trailing_floor": 4837.7,
     "room_trailing": 168.28,
-    "best_day": null,
-    "best_day_pct": null,
+    "best_day": "2026-11-10",
+    "best_day_pct": 1071.1,
     "consistency_met": false
   },
-  "daily_accra": [],
+  "daily_accra": [
+    {
+      "day": "2026-11-09",
+      "pnl": 54.41
+    },
+    {
+      "day": "2026-11-10",
+      "pnl": 64.05
+    },
+    {
+      "day": "2026-11-11",
+      "pnl": 19.24
+    },
+    {
+      "day": "2026-11-12",
+      "pnl": -26.14
+    },
+    {
+      "day": "2026-11-13",
+      "pnl": -27.35
+    },
+    {
+      "day": "2026-11-16",
+      "pnl": -37.12
+    },
+    {
+      "day": "2026-11-17",
+      "pnl": -38.52
+    },
+    {
+      "day": "2026-11-27",
+      "pnl": -2.59
+    }
+  ],
   "curve": [
     {
       "t": "Start",
       "cum": 0.0
+    },
+    {
+      "t": "2026-11-09 18:01",
+      "cum": 35.45
+    },
+    {
+      "t": "2026-11-09 20:00",
+      "cum": 54.41
+    },
+    {
+      "t": "2026-11-10 13:30",
+      "cum": 85.0
+    },
+    {
+      "t": "2026-11-10 13:41",
+      "cum": 118.46
+    },
+    {
+      "t": "2026-11-11 13:13",
+      "cum": 99.76
+    },
+    {
+      "t": "2026-11-11 14:57",
+      "cum": 137.7
+    },
+    {
+      "t": "2026-11-12 12:40",
+      "cum": 118.85
+    },
+    {
+      "t": "2026-11-12 14:30",
+      "cum": 111.56
+    },
+    {
+      "t": "2026-11-13 14:30",
+      "cum": 102.61
+    },
+    {
+      "t": "2026-11-13 15:10",
+      "cum": 84.21
+    },
+    {
+      "t": "2026-11-16 09:45",
+      "cum": 65.49
+    },
+    {
+      "t": "2026-11-16 13:24",
+      "cum": 47.09
+    },
+    {
+      "t": "2026-11-17 11:37",
+      "cum": 28.33
+    },
+    {
+      "t": "2026-11-17 16:24",
+      "cum": 8.57
+    },
+    {
+      "t": "2026-11-27 14:34",
+      "cum": -8.93
+    },
+    {
+      "t": "2026-11-27 20:00",
+      "cum": 5.98
     }
   ],
-  "recent_trades": [],
-  "rejections": [],
+  "recent_trades": [
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.07,
+      "usd": 14.91,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 38397,
+      "exit_utc": "2026-11-27T20:00:03Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.07,
+      "usd": -17.5,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 19452,
+      "exit_utc": "2026-11-27T14:34:17Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.08,
+      "usd": -19.76,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 22464,
+      "exit_utc": "2026-11-17T16:24:29Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.14,
+      "usd": -18.76,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 9178,
+      "exit_utc": "2026-11-17T11:37:59Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.1,
+      "usd": -18.4,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 13788,
+      "exit_utc": "2026-11-16T13:24:57Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.08,
+      "usd": -18.72,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 2440,
+      "exit_utc": "2026-11-16T09:45:52Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.1,
+      "usd": -18.4,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 19823,
+      "exit_utc": "2026-11-13T15:10:35Z"
+    },
+    {
+      "symbol": "NAS100",
+      "side": "buy",
+      "variant": "nas_overnight",
+      "lots": 0.01,
+      "usd": -8.95,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 54902,
+      "exit_utc": "2026-11-13T14:30:05Z"
+    },
+    {
+      "symbol": "NAS100",
+      "side": "buy",
+      "variant": "nas_overnight",
+      "lots": 0.01,
+      "usd": -7.29,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 54909,
+      "exit_utc": "2026-11-12T14:30:13Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.13,
+      "usd": -18.85,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 12612,
+      "exit_utc": "2026-11-12T12:40:19Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.07,
+      "usd": 37.94,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 19652,
+      "exit_utc": "2026-11-11T14:57:46Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.17,
+      "usd": -18.7,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 13977,
+      "exit_utc": "2026-11-11T13:13:01Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.14,
+      "usd": 33.46,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 16561,
+      "exit_utc": "2026-11-10T13:41:16Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "main_b0_s1.5",
+      "lots": 0.07,
+      "usd": 30.59,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 15589,
+      "exit_utc": "2026-11-10T13:30:06Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.06,
+      "usd": 18.96,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 36593,
+      "exit_utc": "2026-11-09T20:00:02Z"
+    },
+    {
+      "symbol": "US30",
+      "side": "buy",
+      "variant": "main_b0_s1.5",
+      "lots": 0.05,
+      "usd": 35.45,
+      "R": null,
+      "reason": "broker_close",
+      "held_s": 27385,
+      "exit_utc": "2026-11-09T18:01:39Z"
+    }
+  ],
+  "rejections": [
+    {
+      "utc": 1796634915.0724003,
+      "symbol": "EURUSD",
+      "reasons": [
+        "live_order_failed"
+      ]
+    },
+    {
+      "utc": 1796634611.103023,
+      "symbol": "US30",
+      "reasons": [
+        "live_order_failed"
+      ]
+    }
+  ],
   "strategies": {
     "london_orb": {
       "magic": 619001,
