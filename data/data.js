@@ -1,29 +1,29 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-08T00:18:52Z",
+  "updated_utc": "2026-12-12T15:39:41Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
   "summary_age_s": 0,
-  "mode": "LIVE",
+  "mode": "AI_360_DESK",
   "trade_allowed": true,
   "orb_error": null,
   "kpis": {
-    "balance": 5005.98,
-    "equity": 5005.98,
-    "net_pnl": 5.98,
-    "win_rate": 37.5,
+    "balance": 4987.0,
+    "equity": 4987.0,
+    "net_pnl": -13.0,
+    "win_rate": 33.3,
     "wins": 6,
-    "losses": 10,
-    "total_trades": 16,
-    "profit_factor": 1.04,
+    "losses": 12,
+    "total_trades": 18,
+    "profit_factor": 0.93,
     "target": 5500.0,
-    "to_target": 494.02,
-    "daily_floor": 4805.98,
-    "room_daily": 200.0,
+    "to_target": 513.0,
+    "daily_floor": 4787.52,
+    "room_daily": 199.48,
     "trailing_floor": 4837.7,
-    "room_trailing": 168.28,
+    "room_trailing": 149.3,
     "best_day": "2026-11-10",
-    "best_day_pct": 1071.1,
+    "best_day_pct": 0.0,
     "consistency_met": false
   },
   "daily_accra": [
@@ -58,6 +58,10 @@ window.BG_DATA = {
     {
       "day": "2026-11-27",
       "pnl": -2.59
+    },
+    {
+      "day": "2026-12-08",
+      "pnl": -18.98
     }
   ],
   "curve": [
@@ -128,9 +132,39 @@ window.BG_DATA = {
     {
       "t": "2026-11-27 20:00",
       "cum": 5.98
+    },
+    {
+      "t": "2026-12-08 04:42",
+      "cum": 5.64
+    },
+    {
+      "t": "2026-12-08 15:58",
+      "cum": -13.0
     }
   ],
   "recent_trades": [
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "london_orb_manual",
+      "lots": 0.08,
+      "usd": -18.64,
+      "R": -0.996,
+      "reason": "sl_hit",
+      "held_s": 18108,
+      "exit_utc": "2026-12-08T15:58:40Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "variant": "unlock_test",
+      "lots": 0.01,
+      "usd": -0.34,
+      "R": null,
+      "reason": "manual_close",
+      "held_s": 61,
+      "exit_utc": "2026-12-08T04:42:01Z"
+    },
     {
       "symbol": "EURUSD",
       "side": "sell",
@@ -325,13 +359,18 @@ window.BG_DATA = {
     }
   ],
   "strategies": {
+    "bg_360_ai_desk": {
+      "model": "gemini-3.8-flash",
+      "execution": "manual_mt5_mobile",
+      "risk_cap_usd": 10.0,
+      "armed": true
+    },
     "london_orb": {
       "magic": 619001,
       "symbols": [
-        "EURUSD",
-        "US30"
+        "EURUSD"
       ],
-      "risk_usd": 20.0
+      "armed": false
     },
     "nas_overnight": {
       "magic": 619002,
