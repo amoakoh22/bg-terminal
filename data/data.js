@@ -1,5 +1,5 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-16T18:26:52Z",
+  "updated_utc": "2026-12-17T07:57:59Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
@@ -8,20 +8,20 @@ window.BG_DATA = {
   "trade_allowed": true,
   "orb_error": null,
   "kpis": {
-    "balance": 4999.85,
-    "equity": 4999.85,
-    "net_pnl": -0.15,
-    "win_rate": 37.5,
+    "balance": 4986.72,
+    "equity": 4986.72,
+    "net_pnl": -13.28,
+    "win_rate": 36.0,
     "wins": 9,
-    "losses": 15,
-    "total_trades": 24,
-    "profit_factor": 1.0,
+    "losses": 16,
+    "total_trades": 25,
+    "profit_factor": 0.94,
     "target": 5500.0,
-    "to_target": 500.15,
-    "daily_floor": 4799.86,
-    "room_daily": 199.99,
+    "to_target": 513.28,
+    "daily_floor": 4787.25,
+    "room_daily": 199.47,
     "trailing_floor": 4837.7,
-    "room_trailing": 162.15,
+    "room_trailing": 149.02,
     "best_day": "2026-11-10",
     "best_day_pct": 0.0,
     "consistency_met": false
@@ -66,6 +66,10 @@ window.BG_DATA = {
     {
       "day": "2026-12-16",
       "pnl": 12.85
+    },
+    {
+      "day": "2026-12-17",
+      "pnl": -13.13
     }
   ],
   "curve": [
@@ -166,11 +170,26 @@ window.BG_DATA = {
       "cum": -16.29
     },
     {
-      "t": "2026-12-16 18:24",
+      "t": "2026-12-16 18:02",
       "cum": -0.15
+    },
+    {
+      "t": "2026-12-17 00:54",
+      "cum": -13.28
     }
   ],
   "recent_trades": [
+    {
+      "symbol": "USDJPY",
+      "side": "buy",
+      "variant": "bg_360_ai_desk",
+      "lots": 0.09,
+      "usd": -13.13,
+      "R": -0.88,
+      "reason": "sl_hit",
+      "held_s": 14049,
+      "exit_utc": "2026-12-17T00:54:09Z"
+    },
     {
       "symbol": "USDCAD",
       "side": "buy",
@@ -180,7 +199,7 @@ window.BG_DATA = {
       "R": 1.61,
       "reason": "tp_hit",
       "held_s": 40980,
-      "exit_utc": "2026-12-16T18:24:00Z"
+      "exit_utc": "2026-12-16T18:02:22Z"
     },
     {
       "symbol": "USDJPY",
@@ -456,7 +475,7 @@ window.BG_DATA = {
     "bg_360_ai_desk": {
       "model": "gemini-3.8-flash",
       "execution": "manual_mt5_mobile",
-      "risk_cap_usd": 15.0,
+      "risk_cap_usd": 10.0,
       "armed": true
     },
     "london_orb": {
