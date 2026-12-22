@@ -1,27 +1,27 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-22T02:15:48Z",
+  "updated_utc": "2026-12-22T02:23:21Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
   "summary_age_s": 0,
-  "mode": "AI_360_DESK",
-  "trade_allowed": true,
+  "mode": "PAUSED_REBUILD",
+  "trade_allowed": false,
   "orb_error": null,
   "kpis": {
-    "balance": 4962.64,
-    "equity": 4961.53,
-    "net_pnl": -37.36,
-    "win_rate": 31.0,
+    "balance": 4961.84,
+    "equity": 4961.47,
+    "net_pnl": -38.16,
+    "win_rate": 30.0,
     "wins": 9,
-    "losses": 20,
-    "total_trades": 29,
+    "losses": 21,
+    "total_trades": 30,
     "profit_factor": 0.84,
     "target": 5500.0,
-    "to_target": 537.36,
-    "daily_floor": 4764.13,
-    "room_daily": 198.51,
+    "to_target": 538.16,
+    "daily_floor": 4763.37,
+    "room_daily": 198.47,
     "trailing_floor": 4837.7,
-    "room_trailing": 124.94,
+    "room_trailing": 124.14,
     "best_day": "2026-11-10",
     "best_day_pct": 0.0,
     "consistency_met": false
@@ -78,6 +78,10 @@ window.BG_DATA = {
     {
       "day": "2026-12-21",
       "pnl": -7.63
+    },
+    {
+      "day": "2026-12-22",
+      "pnl": -0.9
     }
   ],
   "curve": [
@@ -200,9 +204,24 @@ window.BG_DATA = {
     {
       "t": "2026-12-21 10:40",
       "cum": -37.16
+    },
+    {
+      "t": "2026-12-22 02:20",
+      "cum": -38.06
     }
   ],
   "recent_trades": [
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "manual_risk_cut",
+      "lots": 0.02,
+      "usd": -0.9,
+      "R": -0.09,
+      "reason": "manual_close",
+      "held_s": 216000,
+      "exit_utc": "2026-12-22T02:20:00Z"
+    },
     {
       "symbol": "EURUSD",
       "side": "sell",
@@ -544,7 +563,7 @@ window.BG_DATA = {
       "model": "gemini-3.8-flash",
       "execution": "manual_mt5_mobile",
       "risk_cap_usd": 10.0,
-      "armed": true
+      "armed": false
     },
     "london_orb": {
       "magic": 619001,
