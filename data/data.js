@@ -1,5 +1,5 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-17T07:57:59Z",
+  "updated_utc": "2026-12-22T02:15:48Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
@@ -8,20 +8,20 @@ window.BG_DATA = {
   "trade_allowed": true,
   "orb_error": null,
   "kpis": {
-    "balance": 4986.72,
-    "equity": 4986.72,
-    "net_pnl": -13.28,
-    "win_rate": 36.0,
+    "balance": 4962.64,
+    "equity": 4961.53,
+    "net_pnl": -37.36,
+    "win_rate": 31.0,
     "wins": 9,
-    "losses": 16,
-    "total_trades": 25,
-    "profit_factor": 0.94,
+    "losses": 20,
+    "total_trades": 29,
+    "profit_factor": 0.84,
     "target": 5500.0,
-    "to_target": 513.28,
-    "daily_floor": 4787.25,
-    "room_daily": 199.47,
+    "to_target": 537.36,
+    "daily_floor": 4764.13,
+    "room_daily": 198.51,
     "trailing_floor": 4837.7,
-    "room_trailing": 149.02,
+    "room_trailing": 124.94,
     "best_day": "2026-11-10",
     "best_day_pct": 0.0,
     "consistency_met": false
@@ -69,7 +69,15 @@ window.BG_DATA = {
     },
     {
       "day": "2026-12-17",
-      "pnl": -13.13
+      "pnl": -20.67
+    },
+    {
+      "day": "2026-12-18",
+      "pnl": -8.71
+    },
+    {
+      "day": "2026-12-21",
+      "pnl": -7.63
     }
   ],
   "curve": [
@@ -176,9 +184,69 @@ window.BG_DATA = {
     {
       "t": "2026-12-17 00:54",
       "cum": -13.28
+    },
+    {
+      "t": "2026-12-17 21:21",
+      "cum": -20.82
+    },
+    {
+      "t": "2026-12-18 01:00",
+      "cum": -29.21
+    },
+    {
+      "t": "2026-12-18 14:35",
+      "cum": -29.53
+    },
+    {
+      "t": "2026-12-21 10:40",
+      "cum": -37.16
     }
   ],
   "recent_trades": [
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "bg_360_ai_desk",
+      "lots": 0.03,
+      "usd": -7.63,
+      "R": -0.76,
+      "reason": "sl_hit",
+      "held_s": 243120,
+      "exit_utc": "2026-12-21T10:40:02Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "side": "sell",
+      "variant": "manual_adjust",
+      "lots": 0.08,
+      "usd": -0.32,
+      "R": null,
+      "reason": "manual_close",
+      "held_s": 30,
+      "exit_utc": "2026-12-18T14:35:34Z"
+    },
+    {
+      "symbol": "USDCAD",
+      "side": "buy",
+      "variant": "bg_360_ai_desk",
+      "lots": 0.05,
+      "usd": -8.39,
+      "R": -0.84,
+      "reason": "sl_hit",
+      "held_s": 21600,
+      "exit_utc": "2026-12-18T01:00:32Z"
+    },
+    {
+      "symbol": "USDCAD",
+      "side": "buy",
+      "variant": "bg_360_ai_desk",
+      "lots": 0.04,
+      "usd": -7.54,
+      "R": -0.75,
+      "reason": "sl_hit",
+      "held_s": 21600,
+      "exit_utc": "2026-12-17T21:21:15Z"
+    },
     {
       "symbol": "USDJPY",
       "side": "buy",
