@@ -1,11 +1,11 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-22T02:23:21Z",
+  "updated_utc": "2026-12-22T02:35:06Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
   "summary_age_s": 0,
-  "mode": "PAUSED_REBUILD",
-  "trade_allowed": false,
+  "mode": "AI_360_EVALS",
+  "trade_allowed": true,
   "orb_error": null,
   "kpis": {
     "balance": 4961.84,
@@ -562,8 +562,9 @@ window.BG_DATA = {
     "bg_360_ai_desk": {
       "model": "gemini-3.8-flash",
       "execution": "manual_mt5_mobile",
-      "risk_cap_usd": 10.0,
-      "armed": false
+      "risk_cap_usd": 7.0,
+      "armed": true,
+      "agent_evals": 6
     },
     "london_orb": {
       "magic": 619001,
